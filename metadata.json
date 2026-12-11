@@ -1,0 +1,6 @@
+{
+  "name": "UKMLIKM E-Commerce",
+  "description": "Platform e-commerce dan inkubator kewirausahaan resmi UKM LIKM UIN Sunan Gunung Djati Bandung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
